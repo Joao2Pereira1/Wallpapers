@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Wallpapers-+300-8A2BE2?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wallpapers-+450-8A2BE2?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/github/stars/Joao2Pereira1/Wallpapers?style=for-the-badge&logo=github&color=gold" />
   <img src="https://img.shields.io/github/repo-size/Joao2Pereira1/Wallpapers?style=for-the-badge&color=ff69b4&logo=disk&logoColor=white" />
 </p>
@@ -31,6 +31,7 @@ Featuring anime, landscapes, cyberpunk, pixel art and more. This collection is r
 - [Fantasy](#fantasy)
 - [Games](#games)
 - [Japan](#japan)
+- [Landscapes](#landscapes)
 - [Logos](#logos)
 - [Mountains](#mountains)
 - [Nier Automata](#nier-automata)
@@ -38,10 +39,9 @@ Featuring anime, landscapes, cyberpunk, pixel art and more. This collection is r
 - [Relaxing](#relaxing)
 - [Samurai](#samurai)
 - [Sea](#sea)
-- [Surfaces](#surfaces)
-- [Landscapes](#landscapes)
-- [Space](#space)
 - [Shadow of the Colossus](#shadow-of-the-colossus)
+- [Space](#space)
+- [Surfaces](#surfaces)
 - [Trains](#trains)
 - [My Recommendations](#my-recommendations)
 - [Sources](#sources)
@@ -100,7 +100,13 @@ Collection of city-themed wallpapers featuring modern architecture, urban landsc
 
 ## Cyberpunk
 
+Futuristic cyberpunk cityscapes, neon-lit streets, and dystopian sci-fi environments.
+
+#### Preview
+
 <img src="Cyberpunk/cyber_city_ai.jpg" alt="Cyberpunk city skyline wallpaper, neon lights" width="300"> <img src="Cyberpunk/cyberpunk2.jpg" alt="Cyberpunk city wallpaper" width="300"> <img src="Cyberpunk/cyberpunk.webp" alt="Cyberpunk samurai girl wallpaper" width="300"> <img src="Cyberpunk/cyberpunk_town.jpg" alt="Cyberpunk town wallpaper" width="300">
+
+**[Browse the Cyberpunk collection](Cyberpunk/)**
 
 ---
 
@@ -130,13 +136,13 @@ Fantasy-themed wallpapers featuring warriors, mages, dragons, landscapes, and da
 
 ## Games
 
-Games-themed wallpapers from the legendo of zelda, sekiro and more.
+Games-themed wallpapers from The Legend of Zelda, Sekiro, and more.
 
 #### Preview
 
 <img src="Games/link.webp" alt="Link from The Legend of Zelda in horse" width="300"> <img src="Games/sekiro.jpg" alt="Sekiro standing" width="300"> <img src="Games/honkai_yae_miko.webp" alt="Yae Miko from Honkai Impact 3rd" width="300"> <img src="Games/arknights_texas.webp" alt="Texas from Arknights" width="300">
 
-**[Browse the Fantasy collection](Fantasy/)**
+**[Browse the Games collection](Games/)**
 
 ---
 
@@ -158,7 +164,7 @@ A large collection of landscape wallpapers including natural environments, fanta
 
 #### Preview
 
-<img title="" src="Landscapes/windmill.jpg" alt="Beautiful sky landscape wallpaper" width="300"> <img title="" src="Landscapes/cowboy.webp" alt="Cowboy landscape wallpaper" width="300"> <img src="Landscapes/windmill.jpg" alt="Beautiful Windmill wallpaper" width="300"> <img src="Landscapes/ligh_pole.jpg" alt="Light pole night landscape wallpaper" width="300">
+<img title="" src="Landscapes/windmill.jpg" alt="Beautiful sky landscape wallpaper" width="300"> <img title="" src="Landscapes/cowboy.webp" alt="Cowboy landscape wallpaper" width="300"> <img src="Landscapes/crane.png" alt="Crane landscape wallpaper" width="300"> <img src="Landscapes/ligh_pole.jpg" alt="Light pole night landscape wallpaper" width="300">
 
 **[Browse the Landscapes collection](Landscapes/)**
 
@@ -302,7 +308,7 @@ Collection of the wallpapers that i love more.
 
 #### Preview
 
-<img src="Animes/naruto_madara.jpg" width="300"> <img src="Animes/evangelion_asuka2.png" width="300"> <img title="" src="Logos/arch_blue.webp" alt="" width="300"> <img title="" src="Logos/arch_purple.webp" alt="" width="300"> <img title="" src="Elden%20Ring/fire_soldier.webp" alt="" width="300"> <img src="Landscapes/crane.png" width="300"> <img src="Fantasy/castle.jpg" width="300"> <img src="Landscapes/ligh_pole.jpg" width="300"> <img title="" src="Nier%20Automata/2b_nier_automata_ai.webp" alt="" width="300"> <img src="Japan/sekiro.jpg" width="300"> <img title="" src="Landscapes/cowboy.webp" alt="" width="300"> <img src="Relaxing/girl_painting.png" width="300"> <img src="Relaxing/girl_chilling_ruins.jpg" width="300"> <img title="" src="Space/air_space.jpg" alt="" width="300"> <img src="Sea/ocean_with_cloud.png" width="300"> <img title="" src="Samurai/samurai.jpg" alt="" width="300">
+<img src="Animes/naruto_madara.jpg" alt="Naruto Madara Uchiha wallpaper" width="300"> <img src="Animes/evangelion_asuka2.png" alt="Evangelion Asuka wallpaper" width="300"> <img src="Logos/arch_blue.webp" alt="Arch Linux blue logo wallpaper" width="300"> <img src="Logos/arch_purple.webp" alt="Arch Linux purple logo wallpaper" width="300"> <img src="Elden%20Ring/fire_soldier.webp" alt="Elden Ring fire soldier wallpaper" width="300"> <img src="Landscapes/crane.png" alt="Crane landscape wallpaper" width="300"> <img src="Fantasy/castle.jpg" alt="Fantasy castle wallpaper" width="300"> <img src="Landscapes/ligh_pole.jpg" alt="Light pole night landscape wallpaper" width="300"> <img src="Nier%20Automata/2b_nier_automata_ai.webp" alt="Nier Automata 2B wallpaper" width="300"> <img src="Games/sekiro.jpg" alt="Sekiro wallpaper" width="300"> <img src="Landscapes/cowboy.webp" alt="Cowboy landscape wallpaper" width="300"> <img src="Relaxing/girl_painting.png" alt="Girl painting relaxing wallpaper" width="300"> <img src="Relaxing/girl_chilling_ruins.jpg" alt="Girl chilling in ruins wallpaper" width="300"> <img src="Space/air_space.jpg" alt="Space atmosphere wallpaper" width="300"> <img src="Sea/ocean_with_cloud.png" alt="Ocean with clouds wallpaper" width="300"> <img src="Samurai/samurai.jpg" alt="Samurai wallpaper" width="300">
 
 ---
 

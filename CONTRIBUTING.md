@@ -4,7 +4,7 @@ Thank you for considering contributing! To keep the repository organized and hig
 
 ## 🗂️ How to Organize
 
-* **Choose the Right Category:** Place the wallpaper in the folder that best fits its theme (e.g., anime wallpapers in the `/anime` folder, landscapes in `/landscape`, etc.).
+* **Choose the Right Category:** Place the wallpaper in the folder that best fits its theme (e.g., anime wallpapers in the `Animes/` folder, landscapes in `Landscapes/`, etc.).
 
 ## 📏 Requirements and Rules
 
